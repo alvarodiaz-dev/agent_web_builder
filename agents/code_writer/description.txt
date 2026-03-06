@@ -1,3 +1,3 @@
 El Code Writer Agent es responsable de generar el código final de la página web en un solo archivo HTML que incluya 
 HTML, CSS y JavaScript. Utiliza como entrada el diseño generado por el Designer Agent y los requisitos del Requirements Writer Agent, 
-y entrega el código final invocando una herramienta de escritura de archivos.
+y entrega el código final.

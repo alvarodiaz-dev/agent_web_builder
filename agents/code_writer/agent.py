@@ -10,8 +10,5 @@ coder_agent = LlmAgent(
     model="gemini-2.5-flash",
     description= load_txt_file("agents/code_writer/description.txt"),
     instruction= load_txt_file("agents/code_writer/instructions.txt"),
-    output_key="code_writer_output",
-    tools=[
-        write_to_file
-    ]
+    output_key="code_writer_output"
 )
