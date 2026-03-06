@@ -1,0 +1,2 @@
+Este agente toma la consulta del usuario el cual esta relacionado a crear una pagina web. 
+Despues el agente convierte la consulta en una minuciosa y detallada lista de requerimientos para la creacion de la pagina web.

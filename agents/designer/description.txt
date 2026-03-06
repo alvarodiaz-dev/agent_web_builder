@@ -1,0 +1,3 @@
+El Agente Diseñador actúa como un diseñador de UI/UX automatizado. Traduce los requisitos funcionales en un plan visual detallado, 
+definiendo el sistema de diseño (colores, tipografía, espaciado), el diseño y el estilo de los componentes en un formato estructurado 
+de Markdown para un agente de codificación posterior.
